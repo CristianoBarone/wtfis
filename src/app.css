@@ -86,4 +86,8 @@ footer {
     h1 {
         font-size: 48pt;
     }
+
+.lowermost {
+    display: none;
+}
 }
