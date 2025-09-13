@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Anonymous+Pro:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import 'tailwindcss';
+
+body {
+    font-family: "Anonymous Pro", monospace;
+    font-weight: 400;
+    font-style: normal;
+    display: grid;
+    text-align: center;
+}
+
+h1 {
+    margin-top: 20vh;
+    font-size: 72pt;
+}
+
+p {
+    font-size: 14pt;
+    min-height: 27px;
+}
+
+h4 {
+    font-size: 12pt;
+}
+
+.query {
+    background-color: #f0f0f0;
+    border-radius: 5px;
+    width: 50vw;
+    height: 50px;
+    margin: auto;
+    padding: 0 6px;
+} 
+
+.query input {
+    width: 99%;
+    box-sizing: border-box;
+    text-indent: 1px;
+    height: 100%;
+}
+
+.query input::placeholder {
+    color: #aaa;
+}
+
+button {
+    margin: auto;
+    display: inline-flex;
+    border: none;
+    border-radius: 5px;
+    padding: 5px;
+    cursor: pointer;
+}
+
+button#Search {
+    margin: 5px auto;
+    border: solid 2px black;
+}
+
+img:not(#donate-button) {
+    justify-content: center;
+    width: 70px;
+    height: 70px;
+}
+
+.chosen {
+    border-radius: 50%;
+    border: solid 5px #3700ff;
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    text-align: center;
+    background-color: gainsboro;
+    width: 100vw;
+    height: 10%;
+    padding: 5px;
+}
+
+.lowermost {
+    margin-bottom: 10vh;
+}
+
+@media only screen and (max-width: 500px){
+    h1 {
+        font-size: 48pt;
+    }
+}
