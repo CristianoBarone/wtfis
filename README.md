@@ -4,6 +4,9 @@
 
 This as also been proven to slightly (depending on the overall query) improve result precision.
 
+### Using WTFIs as your default search engine
+You can use WTFIs are your default engine by setting the search URL template as:`https://wtfis.top/?q=(your query)`
+
 ## Contributions
 
 Every contribution is welcome, feel free to open a PR if you feel something should be changed, I will review it as soon as possible.
